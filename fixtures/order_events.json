@@ -1,0 +1,11 @@
+[
+  {"order_id": "B", "sale_date": "2024-06-01", "region": "West", "event_ts": "2024-06-01T11:00:00Z", "source_sequence": 2, "status": "POSTED", "amount_cents": 2599},
+  {"order_id": "A", "sale_date": "2024-06-01", "region": "West", "event_ts": "2024-06-01T08:00:00Z", "source_sequence": 1, "status": "POSTED", "amount_cents": 12500},
+  {"order_id": "C", "sale_date": "2024-06-01", "region": "West", "event_ts": "2024-06-01T12:00:00Z", "source_sequence": 1, "status": "POSTED", "amount_cents": null},
+  {"order_id": "E", "sale_date": "2024-06-02", "region": "East", "event_ts": "2024-06-02T08:00:00Z", "source_sequence": 1, "status": "POSTED", "amount_cents": 1000},
+  {"order_id": "A", "sale_date": "2024-06-01", "region": "West", "event_ts": "2024-06-02T01:00:00Z", "source_sequence": 2, "status": "VOID", "amount_cents": null},
+  {"order_id": "F", "sale_date": "2024-06-01", "region": null, "event_ts": "2024-06-01T13:00:00Z", "source_sequence": 1, "status": "POSTED", "amount_cents": 800},
+  {"order_id": "B", "sale_date": "2024-06-01", "region": "West", "event_ts": "2024-06-01T11:00:00Z", "source_sequence": 1, "status": "POSTED", "amount_cents": 2501},
+  {"order_id": "D", "sale_date": "2024-06-01", "region": "West", "event_ts": "2024-06-01T13:00:00Z", "source_sequence": 1, "status": "POSTED", "amount_cents": -500},
+  {"order_id": "G", "sale_date": "2024-06-02", "region": "West", "event_ts": "2024-06-02T09:00:00Z", "source_sequence": 1, "status": "POSTED", "amount_cents": null}
+]

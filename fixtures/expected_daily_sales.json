@@ -1,0 +1,6 @@
+[
+  {"sale_date": "2024-06-01", "region": "UNKNOWN", "order_count": 1, "net_cents": 800},
+  {"sale_date": "2024-06-01", "region": "West", "order_count": 3, "net_cents": 2099},
+  {"sale_date": "2024-06-02", "region": "East", "order_count": 1, "net_cents": 1000},
+  {"sale_date": "2024-06-02", "region": "West", "order_count": 1, "net_cents": 0}
+]
